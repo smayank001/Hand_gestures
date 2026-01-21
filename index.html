@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hand Tracking Particles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <video id="input_video" style="display:none"></video>
+    
+    <div id="ui">
+      <!-- <p>Gestures: <br> 
+      <b>Pinch:</b> Compress <br> 
+      <b>Open Palm:</b> Expand <br>
+      <b>Two Fingers:</b> Change Shape</p> -->
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+    <script type="importmap">
+      { "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js" } }
+    </script>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
